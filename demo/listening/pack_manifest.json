@@ -1,0 +1,328 @@
+{
+  "seed": 20261207,
+  "ref_dir": "../../demo/conditions/ref",
+  "conditions": [
+    "env_coarse",
+    "lp3000",
+    "noise_snr15",
+    "world_f0p2",
+    "world_full"
+  ],
+  "with_reference": true,
+  "anchor": false,
+  "skipped": [],
+  "items": [
+    {
+      "item": 1,
+      "reference_file": "eval-08-mid.wav",
+      "stimuli": [
+        {
+          "token": "S01_a",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S01_b",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S01_c",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S01_d",
+          "condition": "world_full"
+        },
+        {
+          "token": "S01_e",
+          "condition": "lp3000"
+        }
+      ]
+    },
+    {
+      "item": 2,
+      "reference_file": "eval-11-mid.wav",
+      "stimuli": [
+        {
+          "token": "S02_a",
+          "condition": "world_full"
+        },
+        {
+          "token": "S02_b",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S02_c",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S02_d",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S02_e",
+          "condition": "world_f0p2"
+        }
+      ]
+    },
+    {
+      "item": 3,
+      "reference_file": "eval-04-low.wav",
+      "stimuli": [
+        {
+          "token": "S03_a",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S03_b",
+          "condition": "world_full"
+        },
+        {
+          "token": "S03_c",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S03_d",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S03_e",
+          "condition": "env_coarse"
+        }
+      ]
+    },
+    {
+      "item": 4,
+      "reference_file": "eval-05-low.wav",
+      "stimuli": [
+        {
+          "token": "S04_a",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S04_b",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S04_c",
+          "condition": "world_full"
+        },
+        {
+          "token": "S04_d",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S04_e",
+          "condition": "noise_snr15"
+        }
+      ]
+    },
+    {
+      "item": 5,
+      "reference_file": "eval-01-low.wav",
+      "stimuli": [
+        {
+          "token": "S05_a",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S05_b",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S05_c",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S05_d",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S05_e",
+          "condition": "world_full"
+        }
+      ]
+    },
+    {
+      "item": 6,
+      "reference_file": "eval-07-mid.wav",
+      "stimuli": [
+        {
+          "token": "S06_a",
+          "condition": "world_full"
+        },
+        {
+          "token": "S06_b",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S06_c",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S06_d",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S06_e",
+          "condition": "lp3000"
+        }
+      ]
+    },
+    {
+      "item": 7,
+      "reference_file": "eval-09-mid.wav",
+      "stimuli": [
+        {
+          "token": "S07_a",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S07_b",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S07_c",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S07_d",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S07_e",
+          "condition": "world_full"
+        }
+      ]
+    },
+    {
+      "item": 8,
+      "reference_file": "eval-06-low.wav",
+      "stimuli": [
+        {
+          "token": "S08_a",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S08_b",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S08_c",
+          "condition": "world_full"
+        },
+        {
+          "token": "S08_d",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S08_e",
+          "condition": "env_coarse"
+        }
+      ]
+    },
+    {
+      "item": 9,
+      "reference_file": "eval-10-mid.wav",
+      "stimuli": [
+        {
+          "token": "S09_a",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S09_b",
+          "condition": "world_full"
+        },
+        {
+          "token": "S09_c",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S09_d",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S09_e",
+          "condition": "noise_snr15"
+        }
+      ]
+    },
+    {
+      "item": 10,
+      "reference_file": "eval-12-mid.wav",
+      "stimuli": [
+        {
+          "token": "S10_a",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S10_b",
+          "condition": "world_f0p2"
+        },
+        {
+          "token": "S10_c",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S10_d",
+          "condition": "world_full"
+        },
+        {
+          "token": "S10_e",
+          "condition": "noise_snr15"
+        }
+      ]
+    },
+    {
+      "item": 11,
+      "reference_file": "eval-02-low.wav",
+      "stimuli": [
+        {
+          "token": "S11_a",
+          "condition": "world_full"
+        },
+        {
+          "token": "S11_b",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S11_c",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S11_d",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S11_e",
+          "condition": "world_f0p2"
+        }
+      ]
+    },
+    {
+      "item": 12,
+      "reference_file": "eval-03-low.wav",
+      "stimuli": [
+        {
+          "token": "S12_a",
+          "condition": "env_coarse"
+        },
+        {
+          "token": "S12_b",
+          "condition": "lp3000"
+        },
+        {
+          "token": "S12_c",
+          "condition": "noise_snr15"
+        },
+        {
+          "token": "S12_d",
+          "condition": "world_full"
+        },
+        {
+          "token": "S12_e",
+          "condition": "world_f0p2"
+        }
+      ]
+    }
+  ]
+}
