@@ -1,0 +1,74 @@
+{
+  "eval-01-low.wav": {
+    "rms_db_X_vs_ref": 0.962632844432154,
+    "rms_db_Y_vs_ref": 1.7857271429365582,
+    "rms_db_W_vs_ref": 1.0469231747323988,
+    "n_pulses": 420
+  },
+  "eval-02-low.wav": {
+    "rms_db_X_vs_ref": 0.771355942326834,
+    "rms_db_Y_vs_ref": 1.1599366074040858,
+    "rms_db_W_vs_ref": 1.1451541170151311,
+    "n_pulses": 357
+  },
+  "eval-03-low.wav": {
+    "rms_db_X_vs_ref": 0.9803595333668316,
+    "rms_db_Y_vs_ref": 1.2326804225028822,
+    "rms_db_W_vs_ref": 1.3571417517639661,
+    "n_pulses": 236
+  },
+  "eval-04-low.wav": {
+    "rms_db_X_vs_ref": 0.823698649499985,
+    "rms_db_Y_vs_ref": 0.98316152716396,
+    "rms_db_W_vs_ref": 1.172536136727774,
+    "n_pulses": 225
+  },
+  "eval-05-low.wav": {
+    "rms_db_X_vs_ref": 0.5662115940668397,
+    "rms_db_Y_vs_ref": 0.7974540790506777,
+    "rms_db_W_vs_ref": 0.6895305089071823,
+    "n_pulses": 448
+  },
+  "eval-06-low.wav": {
+    "rms_db_X_vs_ref": 0.9579795730032842,
+    "rms_db_Y_vs_ref": 1.208499445147378,
+    "rms_db_W_vs_ref": 0.9978790966687092,
+    "n_pulses": 188
+  },
+  "eval-07-mid.wav": {
+    "rms_db_X_vs_ref": 1.0794166406060919,
+    "rms_db_Y_vs_ref": 1.1891294021175463,
+    "rms_db_W_vs_ref": 0.842618771375576,
+    "n_pulses": 187
+  },
+  "eval-08-mid.wav": {
+    "rms_db_X_vs_ref": 0.7370966185303047,
+    "rms_db_Y_vs_ref": 0.8086239450717959,
+    "rms_db_W_vs_ref": 0.9121083766044797,
+    "n_pulses": 837
+  },
+  "eval-09-mid.wav": {
+    "rms_db_X_vs_ref": 0.8275078493186614,
+    "rms_db_Y_vs_ref": 0.8624899446582356,
+    "rms_db_W_vs_ref": 0.9224234184446224,
+    "n_pulses": 716
+  },
+  "eval-10-mid.wav": {
+    "rms_db_X_vs_ref": 0.7483915934113766,
+    "rms_db_Y_vs_ref": 0.8334131695711265,
+    "rms_db_W_vs_ref": 1.0990487673813338,
+    "n_pulses": 877
+  },
+  "eval-11-mid.wav": {
+    "rms_db_X_vs_ref": 0.7666875272707546,
+    "rms_db_Y_vs_ref": 0.8286153585441194,
+    "rms_db_W_vs_ref": 1.097081267686499,
+    "n_pulses": 1127
+  },
+  "eval-12-mid.wav": {
+    "rms_db_X_vs_ref": 0.8371801944767854,
+    "rms_db_Y_vs_ref": 0.8596890971416644,
+    "rms_db_W_vs_ref": 1.130409757047708,
+    "n_pulses": 485
+  }
+}
