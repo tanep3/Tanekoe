@@ -1,0 +1,43 @@
+targets=2549 done=40 todo=2509
+speakers=100 elapsed=246s rate=0.41 spk/s
+speakers=200 elapsed=479s rate=0.42 spk/s
+speakers=300 elapsed=682s rate=0.44 spk/s
+speakers=400 elapsed=919s rate=0.44 spk/s
+speakers=500 elapsed=1137s rate=0.44 spk/s
+speakers=600 elapsed=1361s rate=0.44 spk/s
+speakers=700 elapsed=1584s rate=0.44 spk/s
+speakers=800 elapsed=1805s rate=0.44 spk/s
+speakers=900 elapsed=2032s rate=0.44 spk/s
+speakers=1000 elapsed=2254s rate=0.44 spk/s
+speakers=1100 elapsed=2477s rate=0.44 spk/s
+speakers=1200 elapsed=2726s rate=0.44 spk/s
+speakers=1300 elapsed=2992s rate=0.43 spk/s
+speakers=1400 elapsed=3222s rate=0.43 spk/s
+speakers=1500 elapsed=3446s rate=0.44 spk/s
+speakers=1600 elapsed=3652s rate=0.44 spk/s
+speakers=1700 elapsed=3861s rate=0.44 spk/s
+speakers=1800 elapsed=4103s rate=0.44 spk/s
+speakers=1900 elapsed=4312s rate=0.44 spk/s
+speakers=2000 elapsed=4559s rate=0.44 spk/s
+speakers=2100 elapsed=4806s rate=0.44 spk/s
+speakers=2200 elapsed=5048s rate=0.44 spk/s
+speakers=2300 elapsed=5289s rate=0.43 spk/s
+speakers=2400 elapsed=5503s rate=0.44 spk/s
+speakers=2500 elapsed=5726s rate=0.44 spk/s
+run finished: new=2509
+speakers with frames: 2549 / 2549
+Traceback (most recent call last):
+  File "/home/muse/dev/Tanekoe/experiments/dictionary/speaker_features/build_speaker_features_v2.py", line 783, in <module>
+    a.fn(a)
+  File "/home/muse/dev/Tanekoe/experiments/dictionary/speaker_features/build_speaker_features_v2.py", line 457, in cmd_finalize
+    pool2 = np.concatenate(pool2)
+            ^^^^^^^^^^^^^^^^^^^^^
+ValueError: need at least one array to concatenate
+Traceback (most recent call last):
+  File "/home/muse/dev/Tanekoe/experiments/dictionary/speaker_features/build_speaker_features_v2.py", line 783, in <module>
+    a.fn(a)
+  File "/home/muse/dev/Tanekoe/experiments/dictionary/speaker_features/build_speaker_features_v2.py", line 711, in cmd_scatter
+    rows = list(csv.DictReader(open(OUT / "speaker_features_v2.csv",
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/muse/dev/Tanekoe/experiments/dictionary/speaker_features/speaker_features_v2.csv'
+ALLDONE
