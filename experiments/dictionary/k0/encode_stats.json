@@ -1,0 +1,177 @@
+{
+ "eval-01-low.wav": {
+  "utterance_scale": 0.9392,
+  "scale_classes_used": 3,
+  "steady_frames": 339,
+  "frames_total": 2001,
+  "frames_voiced": 1109,
+  "frames_replaced": 1109,
+  "class_counts": {
+   "1": 345,
+   "3": 335,
+   "0": 259,
+   "2": 117,
+   "4": 53
+  }
+ },
+ "eval-02-low.wav": {
+  "utterance_scale": 0.9932,
+  "scale_classes_used": 3,
+  "steady_frames": 298,
+  "frames_total": 1128,
+  "frames_voiced": 668,
+  "frames_replaced": 668,
+  "class_counts": {
+   "3": 238,
+   "1": 289,
+   "0": 59,
+   "4": 79,
+   "2": 3
+  }
+ },
+ "eval-03-low.wav": {
+  "utterance_scale": 0.9079,
+  "scale_classes_used": 2,
+  "steady_frames": 198,
+  "frames_total": 1765,
+  "frames_voiced": 438,
+  "frames_replaced": 438,
+  "class_counts": {
+   "0": 155,
+   "3": 226,
+   "1": 57
+  }
+ },
+ "eval-04-low.wav": {
+  "utterance_scale": 0.9745,
+  "scale_classes_used": 2,
+  "steady_frames": 151,
+  "frames_total": 1253,
+  "frames_voiced": 389,
+  "frames_replaced": 389,
+  "class_counts": {
+   "0": 68,
+   "1": 128,
+   "3": 188,
+   "4": 5
+  }
+ },
+ "eval-05-low.wav": {
+  "utterance_scale": 0.9542,
+  "scale_classes_used": 4,
+  "steady_frames": 331,
+  "frames_total": 986,
+  "frames_voiced": 722,
+  "frames_replaced": 722,
+  "class_counts": {
+   "3": 234,
+   "0": 133,
+   "1": 104,
+   "2": 242,
+   "4": 9
+  }
+ },
+ "eval-06-low.wav": {
+  "utterance_scale": 0.8877,
+  "scale_classes_used": 2,
+  "steady_frames": 113,
+  "frames_total": 1316,
+  "frames_voiced": 357,
+  "frames_replaced": 357,
+  "class_counts": {
+   "0": 165,
+   "3": 139,
+   "1": 53
+  }
+ },
+ "eval-07-mid.wav": {
+  "utterance_scale": 0.9406,
+  "scale_classes_used": 3,
+  "steady_frames": 128,
+  "frames_total": 1264,
+  "frames_voiced": 308,
+  "frames_replaced": 308,
+  "class_counts": {
+   "3": 170,
+   "0": 53,
+   "1": 76,
+   "4": 8,
+   "2": 1
+  }
+ },
+ "eval-08-mid.wav": {
+  "utterance_scale": 1.0988,
+  "scale_classes_used": 5,
+  "steady_frames": 386,
+  "frames_total": 1496,
+  "frames_voiced": 1181,
+  "frames_replaced": 1181,
+  "class_counts": {
+   "1": 425,
+   "0": 172,
+   "4": 158,
+   "2": 62,
+   "3": 364
+  }
+ },
+ "eval-09-mid.wav": {
+  "utterance_scale": 1.1271,
+  "scale_classes_used": 5,
+  "steady_frames": 382,
+  "frames_total": 1303,
+  "frames_voiced": 1003,
+  "frames_replaced": 1003,
+  "class_counts": {
+   "0": 103,
+   "3": 208,
+   "1": 402,
+   "4": 188,
+   "2": 102
+  }
+ },
+ "eval-10-mid.wav": {
+  "utterance_scale": 1.1485,
+  "scale_classes_used": 5,
+  "steady_frames": 351,
+  "frames_total": 1922,
+  "frames_voiced": 1196,
+  "frames_replaced": 1196,
+  "class_counts": {
+   "4": 193,
+   "1": 352,
+   "3": 396,
+   "0": 98,
+   "2": 157
+  }
+ },
+ "eval-11-mid.wav": {
+  "utterance_scale": 1.0911,
+  "scale_classes_used": 5,
+  "steady_frames": 519,
+  "frames_total": 1807,
+  "frames_voiced": 1497,
+  "frames_replaced": 1497,
+  "class_counts": {
+   "1": 558,
+   "4": 215,
+   "0": 174,
+   "3": 430,
+   "2": 120
+  }
+ },
+ "eval-12-mid.wav": {
+  "utterance_scale": 1.089,
+  "scale_classes_used": 3,
+  "steady_frames": 200,
+  "frames_total": 713,
+  "frames_voiced": 618,
+  "frames_replaced": 618,
+  "class_counts": {
+   "2": 56,
+   "1": 171,
+   "4": 22,
+   "3": 321,
+   "0": 48
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "seed_sample": 20261210,
+ "snr_min_db": 35.0,
+ "min_classes_spk": 4,
+ "min_frames_spk": 200,
+ "pool_speakers": 1596,
+ "sample_speakers": 400,
+ "sample_gender": {
+  "male_masculine": 122,
+  "female_feminine": 133,
+  "": 141,
+  "do_not_wish_to_say": 4
+ },
+ "sample_snr_db": {
+  "min": 35.0,
+  "median": 45.95,
+  "max": 80.0
+ },
+ "sample_clips": 1200,
+ "total_valid_frames": 246218,
+ "class_speaker_counts": [
+  394,
+  400,
+  378,
+  400,
+  392
+ ],
+ "class_frame_counts": [
+  32361,
+  66866,
+  42414,
+  68770,
+  35807
+ ],
+ "ref_f1_hz": [
+  827.9,
+  415.8,
+  218.1,
+  522.2,
+  369.1
+ ],
+ "ref_f2_hz": [
+  1632.3,
+  1700.2,
+  1716.1,
+  1171.2,
+  2606.0
+ ],
+ "scale_replication_check": {
+  "n_compared": 2545,
+  "max_abs_diff": 0.0004998942647322924,
+  "mean_abs_diff": 0.0002539733443270193
+ },
+ "frame_count_mismatches_vs_v2_checkpoints": [],
+ "n_mismatch_speakers": 0,
+ "elapsed_sec": 1214.5
+}
